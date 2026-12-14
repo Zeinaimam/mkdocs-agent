@@ -1,0 +1,8 @@
+﻿.venv/
+mkdocs/
+__pycache__/
+.ipynb_checkpoints/
+.env
+chunk_vectors.npy
+chroma_db/
+chunk_vectors*.npy
