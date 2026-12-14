@@ -24,8 +24,8 @@ All code and saved outputs are in [`mkdocs_agent.ipynb`](mkdocs_agent.ipynb). Th
    ```
 2. Clone this repo, and clone MkDocs inside it (the notebook reads `mkdocs/docs/user-guide`):
    ```bash
-   git clone <this repo>
-   cd <this repo>
+   git clone https://github.com/Zeinaimam/mkdocs-agent.git
+   cd mkdocs-agent
    git clone --depth 1 https://github.com/mkdocs/mkdocs.git
    ```
 3. Create a virtual environment (Python 3.12) and install the packages:
